@@ -1,0 +1,2 @@
+./logger-v2 -exep <chemin_binaire> [-bd] [-o fichier.log] [-no-noise] [-follow]
+
