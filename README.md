@@ -26,12 +26,26 @@ Commande :
 -bd (binaire détail) : plus de détails sur l'exécutable 
 
 Compatibilité :
--32bits et 64bits
+-64bits
 -Windows et linux 
 -Java 25 (Multiplateforme)
 
+Depandace :
+Aucun
+
 A vénir :
 -Version build en python 
+-Version 32 bits du build
 -Ajout de live logger (capture chaque fonctions, Appel ou fichier de l'exe pendant qu'elle est en processus)
+
+Code source ouvert :
+Vous pouvez modifier ajouter des fonctions et même créé une build pour Macos ou pour les 32bits
+A compiler avec ou mingw-w64 ou la version linux de gcc ou java pour compiler :
+Mingw-w64 : Windows 
+gcc logger_win.c -o logger.exe -O2 -Wall
+gcc linux : Linux 
+gcc logger_linux.c -o logger -O2 -Wall
+Java :
+javac LoggerApp.java
 
 Created by Lucalis
