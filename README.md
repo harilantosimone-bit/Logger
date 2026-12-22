@@ -1,7 +1,7 @@
 Logger:
 Applications pour multiplateforme permettant de
 voir les appels, fonctions et fichier so,dll
-seulement au lancement de l'exécutable. 
+seulement au lancement et fermeture de l'exécutable. 
 Que se soit pour linux ou Windows 
 Une version java est déjà disponible si vous 
 utiliser MacOs ou autre type de système compatible avec java.
